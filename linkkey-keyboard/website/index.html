@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LinkKey: the keyboard that translates as you type</title>
+<meta name="description" content="Translate inside WhatsApp, Instagram, X, Threads and Snapchat. Roman Urdu, Hinglish and 59 offline languages.">
+<style>
+:root{--bg:#f1f8f4;--ink:#0b2b22;--panel:#dcefe4;--hot:#ff5c3a;--mute:#4d6b60}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+.w{max-width:1040px;margin:0 auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;font-weight:800;font-size:1.3rem}
+nav span{color:var(--hot)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:24px 0 70px}
+h1{font-size:clamp(2.3rem,6vw,4.1rem);line-height:1.04;margin:0 0 18px;letter-spacing:-1px}
+.lead{color:var(--mute);max-width:34ch;margin:0 0 26px}
+.dl{display:inline-block;background:var(--hot);color:#fff;font-weight:800;text-decoration:none;padding:17px 30px;border-radius:14px;font-size:1.1rem}
+.dl:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.small{display:block;margin-top:10px;color:var(--mute);font-size:.9rem}
+.phone{background:var(--ink);border-radius:36px;padding:14px;max-width:340px;margin:auto;box-shadow:0 24px 50px rgba(11,43,34,.25)}
+.chat{background:#e6f4ea;border-radius:24px 24px 0 0;padding:18px 14px;min-height:210px;display:flex;flex-direction:column;gap:10px}
+.b{max-width:80%;padding:9px 13px;border-radius:14px;font-size:.95rem;line-height:1.35}
+.in{background:#fff;align-self:flex-start}.out{background:#bfe8c9;align-self:flex-end}
+.field{background:#fff;padding:10px 14px;font-weight:700;font-size:.95rem;border-top:1px solid #cfe3d6}
+.kb{background:#1b1f2a;border-radius:0 0 24px 24px;padding:8px}
+.bar{display:flex;gap:6px}
+.bar i{flex:1;background:#343b4f;color:#fff;border-radius:8px;padding:8px 0;text-align:center;font:600 .78rem system-ui}
+.bar i.go{background:#fca311;color:#14213d;flex:1.3}
+.keys{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;margin-top:6px}
+.keys u{height:24px;background:#343b4f;border-radius:5px}
+section{padding:52px 0;border-top:2px solid var(--panel)}
+h2{font-size:2rem;margin:0 0 22px;letter-spacing:-.5px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;background:var(--panel);border-radius:18px;padding:22px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;margin-bottom:10px}
+.apps{display:flex;flex-wrap:wrap;gap:10px}
+.apps span{background:var(--ink);color:#fff;border-radius:999px;padding:9px 18px;font-weight:700}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+p{margin:0 0 12px}.mute{color:var(--mute)}
+footer{padding:30px 0 50px;color:var(--mute);font-size:.9rem}
+@media(max-width:760px){.hero,.two,.steps{grid-template-columns:1fr}}
+</style></head><body>
+<div class="w">
+<nav>Link<span>Key</span></nav>
+<div class="hero">
+  <div>
+    <h1>Type your way. Send it in theirs.</h1>
+    <p class="lead">A real keyboard for Android. Write in English, tap Translate, and your message turns into Roman Urdu, Hinglish or any of 59 languages.</p>
+    <a class="dl" href="linkkey.apk" download>Download for Android</a>
+    <span class="small">Free and small. Language packs download only when you pick them.</span>
+  </div>
+  <div class="phone" aria-hidden="true">
+    <div class="chat"><div class="b in">Bhai kal match hai?</div><div class="b out">Yes, tomorrow at 6 pm.</div></div>
+    <div class="field">Haan bhai, kal shaam 6 baje.</div>
+    <div class="kb"><div class="bar"><i>English</i><i>Roman Urdu</i><i class="go">Translate</i></div>
+    <div class="keys"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></div></div>
+  </div>
+</div>
+</div>
+
+<section><div class="w"><h2>Set up in one minute</h2>
+<ol class="steps">
+<li><b>Install the APK.</b><br>Open the downloaded file. If Android asks, allow installs from your browser.</li>
+<li><b>Turn LinkKey on.</b><br>Open the LinkKey app, tap the first button, then switch LinkKey on.</li>
+<li><b>Switch to it anywhere.</b><br>In any chat, tap the keyboard icon at the bottom right and choose LinkKey.</li>
+</ol></div></section>
+
+<section><div class="w two">
+<div><h2>Works where you chat</h2><p class="mute">It is a keyboard, so it works in every app that lets you type.</p>
+<div class="apps"><span>WhatsApp</span><span>Instagram</span><span>X</span><span>Threads</span><span>Snapchat</span><span>Messages</span></div></div>
+<div><h2>Offline and small</h2><p>Each language pack is about 30 MB and downloads once. After that, that language translates with no internet.</p>
+<p class="mute">Only the languages you use take space. Roman Urdu and Hinglish are built in.</p></div>
+</div></section>
+
+<section><div class="w"><h2>Good to know</h2>
+<p>Type with the Latin alphabet. Choose what you are writing in (English by default) and what you want out. Roman Urdu and Hinglish work as the output language, and Roman Urdu is approximate because it is made from Hindi.</p>
+<p class="mute">iPhone keyboards need an Apple developer account, so this version is Android only.</p></div></section>
+<div class="w"><footer>LinkKey uses Google ML Kit on-device translation.</footer></div>
+</body></html>
